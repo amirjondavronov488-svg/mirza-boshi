@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tea House Mirza Boshi — Authentic Khorezm Cuisine in Ichan-Kala</title>
+  <meta name="description" content="Tea House Mirza Boshi in Ichan-Kala, Khiva. Authentic Khorezm cuisine: Shivit Oshi, Tukhum Barak, Khorezm Plov, Samsa & traditional tea. Book a table online." />
+
+  <!-- Google Fonts (Latin & Cyrillic support) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            majolica: {
+              DEFAULT: '#0f766e',
+              dark: '#0a524d',
+              deep: '#073b37',
+              light: '#14b8a6',
+              tint: '#e6f4f2'
+            },
+            terracotta: {
+              DEFAULT: '#9a3412',
+              dark: '#7c2d12',
+              warm: '#b4431d',
+              soft: '#f7ebe5'
+            },
+            sand: {
+              light: '#fbf8f3',
+              DEFAULT: '#f4ece0',
+              warm: '#eadcc8',
+              border: '#dcc7aa'
+            },
+            gold: {
+              DEFAULT: '#c6933a',
+              light: '#e5c17b'
+            },
+            ink: {
+              DEFAULT: '#241a14',
+              muted: '#5e4c40'
+            }
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', 'sans-serif']
+          },
+          boxShadow: {
+            'oriental': '0 14px 34px -10px rgba(36, 26, 20, 0.12), 0 4px 12px -4px rgba(15, 118, 110, 0.08)',
+            'card': '0 8px 24px -8px rgba(124, 45, 18, 0.10)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle Khiva Majolica Geometric Tile Pattern */
+    .bg-majolica-pattern {
+      background-color: #073b37;
+      background-image:
+        radial-gradient(circle at 24px 24px, rgba(20, 184, 166, 0.16) 2px, transparent 2.5px),
+        radial-gradient(circle at 0px 0px, rgba(198, 147, 58, 0.18) 2px, transparent 2.5px),
+        linear-gradient(45deg, rgba(15, 118, 110, 0.25) 25%, transparent 25%, transparent 75%, rgba(15, 118, 110, 0.25) 75%),
+        linear-gradient(-45deg, rgba(15, 118, 110, 0.25) 25%, transparent 25%, transparent 75%, rgba(15, 118, 110, 0.25) 75%);
+      background-size: 48px 48px;
+    }
+
+    .bg-sand-texture {
+      background-color: #fbf8f3;
+      background-image: radial-gradient(rgba(154, 52, 18, 0.045) 1px, transparent 0);
+      background-size: 22px 22px;
+    }
+
+    /* Oriental Arch Shape */
+    .oriental-arch {
+      border-top-left-radius: 9999px;
+      border-top-right-radius: 9999px;
+    }
+
+    /* Custom Scrollbar & Form Inputs */
+    input[type="date"]::-webkit-calendar-picker-indicator,
+    input[type="time"]::-webkit-calendar-picker-indicator {
+      cursor: pointer;
+      opacity: 0.7;
+    }
+
+    .tile-border {
+      background: repeating-linear-gradient(
+        90deg,
+        #0f766e 0px,
+        #0f766e 18px,
+        #c6933a 18px,
+        #c6933a 22px,
+        #9a3412 22px,
+        #9a3412 40px,
+        #c6933a 40px,
+        #c6933a 44px
+      );
+      height: 4px;
+    }
+  </style>
+</head>
+<body class="bg-sand-texture text-ink font-sans antialiased selection:bg-majolica selection:text-white">
+
+  <!-- Decorative Khivan Majolica Top Strip -->
+  <div class="tile-border w-full"></div>
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-50 bg-sand-light/95 backdrop-blur-md border-b border-sand-border/80">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-2.5 group">
+        <div class="w-9 h-9 rounded-full bg-majolica flex items-center justify-center text-sand-light shadow-sm ring-2 ring-gold/50 shrink-0">
+          <!-- Oriental Star / Dome SVG -->
+          <svg class="w-5 h-5 text-gold-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2L14.8 6.2L19.8 5.2L18.8 10.2L23 13L18.8 15.8L19.8 20.8L14.8 19.8L12 24L9.2 19.8L4.2 20.8L5.2 15.8L1 13L5.2 10.2L4.2 5.2L9.2 6.2L12 2Z" />
+            <circle cx="12" cy="13" r="3" />
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="block font-serif text-xl sm:text-2xl font-bold tracking-wide text-ink group-hover:text-majolica transition-colors">
+            Mirza Boshi
+          </span>
+          <span class="block text-[10px] uppercase tracking-[0.18em] text-terracotta font-semibold" data-i18n="brandSub">
+            Ichan-Kala • Khiva
+          </span>
+        </div>
+      </a>
+
+      <!-- Language Switcher (EN / RU / UZ) -->
+      <div class="flex items-center gap-2">
+        <nav class="inline-flex items-center bg-sand p-1 rounded-full border border-sand-border shadow-inner" aria-label="Language switcher">
+          <button type="button" data-lang="en" class="lang-btn px-2.5 py-1 rounded-full text-xs font-bold tracking-wider transition-all bg-majolica text-white shadow-sm">
+            EN
+          </button>
+          <button type="button" data-lang="ru" class="lang-btn px-2.5 py-1 rounded-full text-xs font-bold tracking-wider transition-all text-ink-muted hover:text-ink">
+            RU
+          </button>
+          <button type="button" data-lang="uz" class="lang-btn px-2.5 py-1 rounded-full text-xs font-bold tracking-wider transition-all text-ink-muted hover:text-ink">
+            UZ
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="relative overflow-hidden bg-majolica-pattern text-sand-light">
+      <!-- Warm Terracotta & Turquoise Ambient Glow -->
+      <div class="absolute inset-0 bg-gradient-to-b from-majolica-deep/85 via-majolica-deep/75 to-[#1c130e]/95 pointer-events-none"></div>
+      <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-terracotta/25 blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-majolica-light/15 blur-3xl pointer-events-none"></div>
+
+      <div class="relative max-w-5xl mx-auto px-4 pt-10 pb-14 sm:py-20">
+        <div class="max-w-2xl mx-auto text-center">
+          <!-- Location Pill -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-gold/40 backdrop-blur-sm mb-5">
+            <span class="w-2 h-2 rounded-full bg-gold-light animate-pulse"></span>
+            <span class="text-xs font-medium tracking-wider uppercase text-sand-warm" data-i18n="heroBadge">
+              Inside UNESCO Fortress Ichan-Kala
+            </span>
+          </div>
+
+          <!-- Main Heading -->
+          <h1 class="font-serif text-3xl sm:text-5xl md:text-[3.35rem] font-bold leading-[1.15] text-sand-light mb-4" data-i18n="heroTitle">
+            Tea House Mirza Boshi — Authentic Khorezm Cuisine in Ichan-Kala
+          </h1>
+
+          <!-- Subtitle -->
+          <p class="text-sm sm:text-base text-sand-warm/90 leading-relaxed max-w-xl mx-auto mb-6" data-i18n="heroSubtitle">
+            Savor centuries-old Khorezmian recipes in a shaded courtyard with carved wooden pillars, hand-painted ceramics, and warm Silk Road hospitality.
+          </p>
+
+          <!-- Rating Badge -->
+          <div class="inline-flex flex-wrap items-center justify-center gap-2.5 px-4 py-2 rounded-2xl bg-[#182825]/90 border border-gold/30 mb-8 shadow-lg">
+            <div class="flex items-center text-gold-light" aria-label="4.5 out of 5 stars">
+              <!-- 4 Full Stars + 1 Half Star -->
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              <svg class="w-4 h-4" viewBox="0 0 20 20">
+                <defs>
+                  <linearGradient id="halfStar">
+                    <stop offset="50%" stop-color="currentColor" />
+                    <stop offset="50%" stop-color="rgba(255,255,255,0.25)" />
+                  </linearGradient>
+                </defs>
+                <path fill="url(#halfStar)" d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+              </svg>
+            </div>
+            <span class="text-sm font-bold text-white">4.5</span>
+            <span class="text-xs text-sand-warm/80">•</span>
+            <span class="text-xs font-medium text-sand-warm" data-i18n="ratingReviews">879+ verified traveler reviews</span>
+          </div>
+
+          <!-- Primary CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 max-w-md mx-auto">
+            <a href="#booking" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-terracotta hover:bg-terracotta-warm active:scale-[0.99] text-white font-semibold text-sm sm:text-base shadow-lg shadow-black/25 border border-gold/40 transition-all">
+              <svg class="w-4 h-4 text-gold-light" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+              </svg>
+              <span data-i18n="btnBook">Book a Table</span>
+            </a>
+            <a href="#menu" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-majolica hover:bg-majolica-dark active:scale-[0.99] text-sand-light font-semibold text-sm sm:text-base border border-majolica-light/40 shadow-lg shadow-black/20 transition-all">
+              <svg class="w-4 h-4 text-gold-light" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+              </svg>
+              <span data-i18n="btnMenu">View Menu</span>
+            </a>
+          </div>
+
+          <!-- Quick Info Strip -->
+          <div class="mt-9 pt-6 border-t border-white/10 grid grid-cols-3 gap-2 text-xs text-sand-warm/85 max-w-lg mx-auto">
+            <div class="flex flex-col items-center gap-1">
+              <span class="text-gold-light font-semibold" data-i18n="stripHoursLabel">Open Daily</span>
+              <span>09:00 – 21:00</span>
+            </div>
+            <div class="flex flex-col items-center gap-1 border-x border-white/10 px-2">
+              <span class="text-gold-light font-semibold" data-i18n="stripCourtyardLabel">Atmosphere</span>
+              <span data-i18n="stripCourtyardVal">Tapchan & Terrace</span>
+            </div>
+            <div class="flex flex-col items-center gap-1">
+              <span class="text-gold-light font-semibold" data-i18n="stripLocationLabel">Landmark</span>
+              <span data-i18n="stripLocationVal">Pahlavon Mahmud, 1</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ornamental Divider -->
+    <div class="tile-border w-full"></div>
+
+    <!-- MENU HIGHLIGHTS SECTION -->
+    <section id="menu" class="py-12 sm:py-16 px-4 max-w-5xl mx-auto">
+      <div class="text-center max-w-xl mx-auto mb-10">
+        <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-majolica mb-2" data-i18n="menuEyebrow">
+          Culinary Heritage of Khiva
+        </span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink mb-3" data-i18n="menuHeading">
+          Signature Khorezm Dishes
+        </h2>
+        <p class="text-sm text-ink-muted leading-relaxed" data-i18n="menuIntro">
+          Prepared fresh to order according to traditional Khorezmian family recipes. Tap any dish to add it to your table reservation note.
+        </p>
+      </div>
+
+      <!-- Menu Cards Grid -->
+      <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+        <!-- Rendered dynamically by JS for clean multi-language support & pre-order selection -->
+      </div>
+
+      <!-- Menu Footnote -->
+      <div class="mt-6 p-4 rounded-2xl bg-sand border border-sand-border/80 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-ink-muted">
+        <div class="flex items-center gap-2.5">
+          <span class="w-7 h-7 rounded-full bg-majolica/10 text-majolica flex items-center justify-center shrink-0 font-bold">i</span>
+          <span data-i18n="menuNote">Vegetarian options, fresh tandoor non bread, and group set menus for tour groups (10–60 guests) are available daily.</span>
+        </div>
+        <a href="#booking" id="selected-dishes-pill" class="hidden shrink-0 px-3.5 py-2 rounded-xl bg-majolica text-white font-semibold shadow-sm hover:bg-majolica-dark transition-colors">
+          <!-- Populated when user selects dishes -->
+        </a>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE BOOKING SECTION -->
+    <section id="booking" class="py-12 sm:py-16 px-4 bg-sand/70 border-y border-sand-border">
+      <div class="max-w-3xl mx-auto">
+        <div class="bg-sand-light rounded-3xl shadow-oriental border border-sand-border overflow-hidden">
+          <!-- Card Header in Majolica Turquoise -->
+          <div class="bg-majolica px-6 py-6 sm:px-8 text-sand-light relative overflow-hidden">
+            <div class="absolute right-0 top-0 bottom-0 w-36 opacity-15 pointer-events-none flex items-center justify-center">
+              <svg class="w-32 h-32 text-gold-light" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="50,5 63,37 95,50 63,63 50,95 37,63 5,50 37,37" />
+                <circle cx="50" cy="50" r="18" />
+              </svg>
+            </div>
+            <span class="inline-block text-[11px] uppercase tracking-[0.2em] text-gold-light font-semibold mb-1" data-i18n="bookEyebrow">
+              Table & Group Dinner Reservation
+            </span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-bold" data-i18n="bookHeading">
+              Reserve Your Table at Mirza Boshi
+            </h2>
+            <p class="text-xs sm:text-sm text-sand-warm/90 mt-1" data-i18n="bookSub">
+              Individual travelers, families, and guided tour groups welcome. No prepayment required.
+            </p>
+          </div>
+
+          <!-- Form Body -->
+          <form id="booking-form" class="p-5 sm:p-8 space-y-5">
+            <!-- Date & Time Row -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="book-date" class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-1.5" data-i18n="labelDate">
+                  Date
+                </label>
+                <input
+                  type="date"
+                  id="book-date"
+                  name="date"
+                  required
+                  class="w-full px-3.5 py-3 rounded-xl bg-white border border-sand-border text-ink text-sm font-medium focus:outline-none focus:ring-2 focus:ring-majolica focus:border-majolica"
+                />
+              </div>
+
+              <div>
+                <label for="book-time" class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-1.5" data-i18n="labelTime">
+                  Time (09:00 – 20:30)
+                </label>
+                <select
+                  id="book-time"
+                  name="time"
+                  required
+                  class="w-full px-3.5 py-3 rounded-xl bg-white border border-sand-border text-ink text-sm font-medium focus:outline-none focus:ring-2 focus:ring-majolica focus:border-majolica"
+                >
+                  <option value="12:00">12:00</option>
+                  <option value="12:30">12:30</option>
+                  <option value="13:00">13:00</option>
+                  <option value="13:30">13:30</option>
+                  <option value="14:00">14:00</option>
+                  <option value="15:00">15:00</option>
+                  <option value="16:30">16:30</option>
+                  <option value="18:00">18:00</option>
+                  <option value="18:30" selected>18:30</option>
+                  <option value="19:00">19:00</option>
+                  <option value="19:30">19:30</option>
+                  <option value="20:00">20:00</option>
+                  <option value="20:30">20:30</option>
+                  <option value="09:30">09:30</option>
+                  <option value="10:30">10:30</option>
+                  <option value="11:30">11:30</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Guests & Seating Preference Row -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-1.5" data-i18n="labelGuests">
+                  Number of Guests
+                </label>
+                <div class="flex items-center bg-white border border-sand-border rounded-xl overflow-hidden">
+                  <button
+                    type="button"
+                    id="guest-minus"
+                    class="w-12 h-11 flex items-center justify-center text-lg font-bold text-majolica hover:bg-majolica-tint active:bg-majolica/20 transition-colors"
+                    aria-label="Decrease guests"
+                  >
+                    −
+                  </button>
+                  <input
+                    type="number"
+                    id="book-guests"
+                    name="guests"
+                    min="1"
+                    max="60"
+                    value="2"
+                    required
+                    class="w-full text-center font-bold text-ink text-sm py-2.5 focus:outline-none"
+                  />
+                  <button
+                    type="button"
+                    id="guest-plus"
+                    class="w-12 h-11 flex items-center justify-center text-lg font-bold text-majolica hover:bg-majolica-tint active:bg-majolica/20 transition-colors"
+                    aria-label="Increase guests"
+                  >
+                    +
+                  </button>
+                </div>
+                <!-- Quick Group Presets -->
+                <div class="flex items-center gap-1.5 mt-2">
+                  <button type="button" data-guests="2" class="guest-preset text-[11px] px-2.5 py-0.5 rounded-full bg-sand border border-sand-border text-ink-muted hover:border-majolica hover:text-majolica transition-colors">2</button>
+                  <button type="button" data-guests="4" class="guest-preset text-[11px] px-2.5 py-0.5 rounded-full bg-sand border border-sand-border text-ink-muted hover:border-majolica hover:text-majolica transition-colors">4</button>
+                  <button type="button" data-guests="8" class="guest-preset text-[11px] px-2.5 py-0.5 rounded-full bg-sand border border-sand-border text-ink-muted hover:border-majolica hover:text-majolica transition-colors">8</button>
+                  <button type="button" data-guests="15" class="guest-preset text-[11px] px-2.5 py-0.5 rounded-full bg-sand border border-sand-border text-ink-muted hover:border-majolica hover:text-majolica transition-colors" data-i18n="presetGroup">15+ Group</button>
+                </div>
+              </div>
+
+              <div>
+                <label for="book-seating" class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-1.5" data-i18n="labelSeating">
+                  Seating Area
+                </label>
+                <select
+                  id="book-seating"
+                  name="seating"
+                  class="w-full px-3.5 py-3 rounded-xl bg-white border border-sand-border text-ink text-sm font-medium focus:outline-none focus:ring-2 focus:ring-majolica focus:border-majolica"
+                >
+                  <option value="courtyard" data-i18n="seatCourtyard">Shaded Courtyard Table</option>
+                  <option value="tapchan" data-i18n="seatTapchan">Traditional Tapchan (Daybed)</option>
+                  <option value="indoor" data-i18n="seatIndoor">Oriental Indoor Hall</option>
+                  <option value="group" data-i18n="seatGroup">Group Banquet Setup</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Guest Name & Phone / WhatsApp -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="book-name" class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-1.5" data-i18n="labelName">
+                  Your Name
+                </label>
+                <input
+                  type="text"
+                  id="book-name"
+                  name="name"
+                  required
+                  data-i18n-placeholder="phName"
+                  placeholder="e.g., Claire Martin"
+                  class="w-full px-3.5 py-3 rounded-xl bg-white border border-sand-border text-ink text-sm focus:outline-none focus:ring-2 focus:ring-majolica focus:border-majolica"
+                />
+              </div>
+
+              <div>
+                <label for="book-phone" class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-1.5" data-i18n="labelPhone">
+                  Phone / WhatsApp
+                </label>
+                <input
+                  type="tel"
+                  id="book-phone"
+                  name="phone"
+                  required
+                  data-i18n-placeholder="phPhone"
+                  placeholder="+33 6 12 34 56 78"
+                  class="w-full px-3.5 py-3 rounded-xl bg-white border border-sand-border text-ink text-sm focus:outline-none focus:ring-2 focus:ring-majolica focus:border-majolica"
+                />
+              </div>
+            </div>
+
+            <!-- Optional Pre-selected Dishes / Special Requests -->
+            <div>
+              <label for="book-notes" class="block text-xs font-bold uppercase tracking-wider text-ink-muted mb-1.5" data-i18n="labelNotes">
+                Pre-ordered Dishes or Wishes (Optional)
+              </label>
+              <textarea
+                id="book-notes"
+                name="notes"
+                rows="2"
+                data-i18n-placeholder="phNotes"
+                placeholder="Shivit Oshi, vegetarian request, tour group arrival..."
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-sand-border text-ink text-sm focus:outline-none focus:ring-2 focus:ring-majolica focus:border-majolica"
+              ></textarea>
+            </div>
+
+            <!-- Submit Button -->
+            <button
+              type="submit"
+              class="w-full py-4 px-6 rounded-xl bg-terracotta hover:bg-terracotta-warm active:scale-[0.99] text-white font-bold text-base shadow-md transition-all flex items-center justify-center gap-2"
+            >
+              <span data-i18n="btnSubmitBooking">Confirm Reservation Request</span>
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </button>
+          </form>
+
+          <!-- Confirmation State (Hidden until submitted) -->
+          <div id="booking-confirmation" class="hidden p-6 sm:p-8 bg-majolica-tint/60 border-t border-majolica/20">
+            <div class="flex items-start gap-3.5">
+              <div class="w-10 h-10 rounded-full bg-majolica text-white flex items-center justify-center shrink-0 shadow-sm">
+                <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+              <div class="flex-1">
+                <h3 class="font-serif text-2xl font-bold text-majolica-deep" data-i18n="confirmTitle">
+                  Reservation Request Ready!
+                </h3>
+                <p id="confirm-summary" class="text-sm text-ink mt-1 leading-relaxed"></p>
+
+                <div class="mt-4 flex flex-col sm:flex-row gap-2.5">
+                  <a
+                    id="whatsapp-confirm-link"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-majolica hover:bg-majolica-dark text-white text-sm font-semibold shadow-sm transition-colors"
+                  >
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                      <path d="M12 2C6.486 2 2 6.486 2 12c0 1.825.492 3.535 1.351 5.008L2 22l5.125-1.341A9.947 9.947 0 0012 22c5.514 0 10-4.486 10-10S17.514 2 12 2zm0 18c-1.576 0-3.095-.454-4.405-1.312l-.316-.207-3.041.796.81-2.963-.226-.328A7.949 7.949 0 014 12c0-4.411 3.589-8 8-8s8 3.589 8 8-3.589 8-8 8z"/>
+                    </svg>
+                    <span data-i18n="btnSendWhatsApp">Send Instant Booking via WhatsApp</span>
+                  </a>
+                  <button
+                    type="button"
+                    id="edit-booking-btn"
+                    class="px-4 py-3 rounded-xl bg-white border border-sand-border text-ink-muted hover:text-ink text-xs font-semibold transition-colors"
+                    data-i18n="btnEditBooking"
+                  >
+                    Modify Details
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS & LOCATION SECTION -->
+    <section id="contacts" class="py-12 sm:py-16 px-4 max-w-5xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
+        <!-- Contact Details Card -->
+        <div class="md:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-sand-border shadow-card flex flex-col justify-between">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-[0.2em] text-terracotta mb-2" data-i18n="contactEyebrow">
+              Find Us in Old Khiva
+            </span>
+            <h2 class="font-serif text-3xl font-bold text-ink mb-6" data-i18n="contactHeading">
+              Contacts & Location
+            </h2>
+
+            <div class="space-y-5">
+              <!-- Address -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-2xl bg-terracotta-soft text-terracotta flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs font-bold uppercase tracking-wider text-ink-muted" data-i18n="addrLabel">Address</div>
+                  <div class="text-base font-semibold text-ink mt-0.5" data-i18n="addrValue">
+                    Khiva, Ichan-Kala, Pahlavon Mahmud St., 1
+                  </div>
+                  <div class="text-xs text-ink-muted mt-0.5" data-i18n="addrHint">
+                    Steps away from Pahlavon Mahmud Mausoleum & Islam Khodja Minaret
+                  </div>
+                </div>
+              </div>
+
+              <!-- Working Hours -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-2xl bg-majolica-tint text-majolica flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs font-bold uppercase tracking-wider text-ink-muted" data-i18n="hoursLabel">Opening Hours</div>
+                  <div class="text-base font-semibold text-ink mt-0.5">
+                    09:00 – 21:00 <span class="text-xs font-medium text-majolica ml-1.5 px-2 py-0.5 rounded-full bg-majolica-tint" data-i18n="hoursDaily">Daily</span>
+                  </div>
+                  <div class="text-xs text-ink-muted mt-0.5" data-i18n="hoursHint">
+                    Morning tea, lunch & sunset courtyard dinner
+                  </div>
+                </div>
+              </div>
+
+              <!-- Phone / WhatsApp -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-2xl bg-terracotta-soft text-terracotta flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-xs font-bold uppercase tracking-wider text-ink-muted" data-i18n="phoneLabel">Phone & WhatsApp</div>
+                  <a href="tel:+998935698989" class="text-lg font-bold text-majolica hover:text-terracotta transition-colors mt-0.5 inline-block">
+                    +998 93 569 89 89
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="mt-7 pt-5 border-t border-sand flex flex-wrap gap-3">
+            <a
+              href="tel:+998935698989"
+              class="flex-1 min-w-[140px] inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-majolica hover:bg-majolica-dark text-white text-sm font-semibold transition-colors"
+            >
+              <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+              <span data-i18n="btnCallNow">Call Now</span>
+            </a>
+            <a
+              href="https://maps.google.com/?q=Mirza+Boshi+Khiva+Pahlavon+Mahmud+1"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex-1 min-w-[140px] inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-sand hover:bg-sand-warm text-ink text-sm font-semibold border border-sand-border transition-colors"
+            >
+              <svg class="w-4 h-4 text-terracotta" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7" />
+              </svg>
+              <span data-i18n="btnOpenMap">Open in Google Maps</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Oriental Architectural Visual Card -->
+        <div class="md:col-span-5 bg-majolica-pattern rounded-3xl p-6 sm:p-8 text-sand-light relative overflow-hidden flex flex-col justify-between border border-majolica-dark shadow-oriental">
+          <div class="absolute inset-0 bg-gradient-to-br from-majolica-deep/80 via-majolica-dark/70 to-terracotta-dark/85 pointer-events-none"></div>
+
+          <div class="relative z-10">
+            <!-- Arch Ornament Frame -->
+            <div class="oriental-arch border border-gold/40 bg-black/20 px-5 pt-8 pb-6 text-center">
+              <div class="w-12 h-12 mx-auto mb-3 rounded-full bg-gold/20 border border-gold/50 flex items-center justify-center text-gold-light">
+                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+              </div>
+              <p class="font-serif italic text-xl sm:text-2xl text-sand-light leading-snug" data-i18n="quoteText">
+                “Where the aroma of fresh green tea and Khorezm spices meets the timeless walls of Ichan-Kala.”
+              </p>
+              <div class="mt-4 text-[11px] uppercase tracking-[0.2em] text-gold-light font-semibold" data-i18n="quoteAuthor">
+                Tea House Mirza Boshi
+              </div>
+            </div>
+          </div>
+
+          <!-- Walking Distances in Ichan-Kala -->
+          <div class="relative z-10 mt-6 pt-4 border-t border-white/15 space-y-2 text-xs text-sand-warm">
+            <div class="flex items-center justify-between">
+              <span data-i18n="walk1Name">Pahlavon Mahmud Mausoleum</span>
+              <span class="font-bold text-gold-light" data-i18n="walk1Time">1 min walk</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span data-i18n="walk2Name">Islam Khodja Minaret</span>
+              <span class="font-bold text-gold-light" data-i18n="walk2Time">2 min walk</span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span data-i18n="walk3Name">Kalta Minor (West Gate)</span>
+              <span class="font-bold text-gold-light" data-i18n="walk3Time">5 min walk</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#1b130e] text-sand-warm/80 py-8 px-4 border-t-4 border-majolica">
+    <div class="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div class="text-center sm:text-left">
+        <span class="font-serif text-lg font-bold text-sand-light">Tea House Mirza Boshi</span>
+        <span class="mx-2 text-gold">•</span>
+        <span data-i18n="footerAddr">Pahlavon Mahmud St., 1, Ichan-Kala, Khiva</span>
+      </div>
+      <div class="text-sand-warm/60" data-i18n="footerCopy">
+        © Tea House Mirza Boshi • Welcome to Khorezm
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Bar for Quick Action -->
+  <div class="sm:hidden sticky bottom-0 z-40 bg-sand-light/95 backdrop-blur-md border-t border-sand-border px-3 py-2.5 flex items-center gap-2.5 shadow-lg">
+    <a
+      href="tel:+998935698989"
+      class="px-3.5 py-2.5 rounded-xl bg-sand border border-sand-border text-majolica font-bold text-xs flex items-center justify-center gap-1.5 shrink-0"
+      aria-label="Call Mirza Boshi"
+    >
+      <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+      </svg>
+      <span data-i18n="mobileCall">Call</span>
+    </a>
+    <a
+      href="#booking"
+      class="flex-1 py-2.5 px-4 rounded-xl bg-terracotta text-white font-bold text-xs text-center shadow-sm"
+      data-i18n="btnBook"
+    >
+      Book a Table
+    </a>
+  </div>
+
+  <!-- Multilingual Data & Interactive Logic -->
+  <script>
+    const translations = {
+      en: {
+        brandSub: "Ichan-Kala • Khiva",
+        heroBadge: "Inside UNESCO Fortress Ichan-Kala",
+        heroTitle: "Tea House Mirza Boshi — Authentic Khorezm Cuisine in Ichan-Kala",
+        heroSubtitle: "Savor centuries-old Khorezmian recipes in a shaded courtyard with carved wooden pillars, hand-painted ceramics, and warm Silk Road hospitality.",
+        ratingReviews: "879+ verified traveler reviews",
+        btnBook: "Book a Table",
+        btnMenu: "View Menu",
+        stripHoursLabel: "Open Daily",
+        stripCourtyardLabel: "Atmosphere",
+        stripCourtyardVal: "Tapchan & Terrace",
+        stripLocationLabel: "Landmark",
+        stripLocationVal: "Pahlavon Mahmud, 1",
+        menuEyebrow: "Culinary Heritage of Khiva",
+        menuHeading: "Signature Khorezm Dishes",
+        menuIntro: "Prepared fresh to order according to traditional Khorezmian family recipes. Tap any dish to include it in your table reservation note.",
+        menuNote: "Vegetarian options, fresh tandoor non bread, and group set menus for tour groups (10–60 guests) are available daily.",
+        addDish: "+ Pre-order",
+        addedDish: "✓ Added to booking",
+        selectedCount: (n) => `${n} dish${n > 1 ? 'es' : ''} added — Go to Booking →`,
+        bookEyebrow: "Table & Group Dinner Reservation",
+        bookHeading: "Reserve Your Table at Mirza Boshi",
+        bookSub: "Individual travelers, families, and guided tour groups welcome. No prepayment required.",
+        labelDate: "Date",
+        labelTime: "Time (09:00 – 20:30)",
+        labelGuests: "Number of Guests",
+        presetGroup: "15+ Group",
+        labelSeating: "Seating Area",
+        seatCourtyard: "Shaded Courtyard Table",
+        seatTapchan: "Traditional Tapchan (Daybed)",
+        seatIndoor: "Oriental Indoor Hall",
+        seatGroup: "Group Banquet Setup",
+        labelName: "Your Name",
+        phName: "e.g., Claire Martin",
+        labelPhone: "Phone / WhatsApp",
+        phPhone: "+33 6 12 34 56 78",
+        labelNotes: "Pre-ordered Dishes or Wishes (Optional)",
+        phNotes: "Shivit Oshi, vegetarian request, tour group arrival...",
+        btnSubmitBooking: "Confirm Reservation Request",
+        confirmTitle: "Reservation Request Ready!",
+        btnSendWhatsApp: "Send Instant Booking via WhatsApp",
+        btnEditBooking: "Modify Details",
+        contactEyebrow: "Find Us in Old Khiva",
+        contactHeading: "Contacts & Location",
+        addrLabel: "Address",
+        addrValue: "Khiva, Ichan-Kala, Pahlavon Mahmud St., 1",
+        addrHint: "Steps away from Pahlavon Mahmud Mausoleum & Islam Khodja Minaret",
+        hoursLabel: "Opening Hours",
+        hoursDaily: "Daily",
+        hoursHint: "Morning tea, lunch & sunset courtyard dinner",
+        phoneLabel: "Phone & WhatsApp",
+        btnCallNow: "Call Now",
+        btnOpenMap: "Open in Google Maps",
+        quoteText: "“Where the aroma of fresh green tea and Khorezm spices meets the timeless walls of Ichan-Kala.”",
+        quoteAuthor: "Tea House Mirza Boshi",
+        walk1Name: "Pahlavon Mahmud Mausoleum",
+        walk1Time: "1 min walk",
+        walk2Name: "Islam Khodja Minaret",
+        walk2Time: "2 min walk",
+        walk3Name: "Kalta Minor (West Gate)",
+        walk3Time: "5 min walk",
+        footerAddr: "Pahlavon Mahmud St., 1, Ichan-Kala, Khiva",
+        footerCopy: "© Tea House Mirza Boshi • Welcome to Khorezm",
+        mobileCall: "Call",
+        confirmMsg: (d) => `Thank you, ${d.name}! Table for ${d.guests} guest(s) on ${d.date} at ${d.time} (${d.seatingLabel}). Tap below to send directly to our host on WhatsApp (+998 93 569 89 89).`
+      },
+      ru: {
+        brandSub: "Ичан-Кала • Хива",
+        heroBadge: "В сердце исторической крепости Ичан-Кала",
+        heroTitle: "Чайхана Mirza Boshi — Аутентичная хорезмская кухня в Ичан-Кале",
+        heroSubtitle: "Вековые рецепты Хорезма в уютном внутреннем дворике с резными колоннами, расписной керамикой и тёплым восточным гостеприимством.",
+        ratingReviews: "879+ отзывов путешественников",
+        btnBook: "Забронировать стол",
+        btnMenu: "Смотреть меню",
+        stripHoursLabel: "Ежедневно",
+        stripCourtyardLabel: "Атмосфера",
+        stripCourtyardVal: "Айван и топчаны",
+        stripLocationLabel: "Ориентир",
+        stripLocationVal: "Пахлавона Махмуда, 1",
+        menuEyebrow: "Гастрономическое наследие Хивы",
+        menuHeading: "Хиты хорезмского меню",
+        menuIntro: "Готовим из-под ножа по старинным семейным рецептам Хорезма. Нажмите на блюдо, чтобы сразу добавить его к пожеланиям в бронь.",
+        menuNote: "Ежедневно доступны вегетарианские блюда, горячие тандырные лепёшки и комплексные сеты для туристических групп (10–60 гостей).",
+        addDish: "+ В предзаказ",
+        addedDish: "✓ Добавлено к брони",
+        selectedCount: (n) => `Выбрано блюд: ${n} — Перейти к брони →`,
+        bookEyebrow: "Бронирование столика и групповых ужинов",
+        bookHeading: "Забронировать стол в Mirza Boshi",
+        bookSub: "Рады индивидуальным гостям, семьям и туристическим группам. Без предоплаты.",
+        labelDate: "Дата визита",
+        labelTime: "Время (09:00 – 20:30)",
+        labelGuests: "Количество гостей",
+        presetGroup: "15+ Группа",
+        labelSeating: "Зона посадки",
+        seatCourtyard: "Тенистый внутренний дворик",
+        seatTapchan: "Традиционный топчан",
+        seatIndoor: "Восточный зал",
+        seatGroup: "Банкетная рассадка для группы",
+        labelName: "Ваше имя",
+        phName: "Например, Алексей Смирнов",
+        labelPhone: "Телефон / WhatsApp",
+        phPhone: "+998 90 123 45 67",
+        labelNotes: "Предзаказ блюд или пожелания (необязательно)",
+        phNotes: "Шивит оши, столик в тени, ужин для группы...",
+        btnSubmitBooking: "Оформить бронь столика",
+        confirmTitle: "Заявка на бронь сформирована!",
+        btnSendWhatsApp: "Отправить бронь в WhatsApp",
+        btnEditBooking: "Изменить данные",
+        contactEyebrow: "Ждём вас в Старой Хиве",
+        contactHeading: "Контакты и адрес",
+        addrLabel: "Адрес",
+        addrValue: "Хива, Ичан-Кала, ул. Пахлавона Махмуда, 1",
+        addrHint: "В двух шагах от мавзолея Пахлавона Махмуда и минарета Ислам-Ходжа",
+        hoursLabel: "Часы работы",
+        hoursDaily: "Без выходных",
+        hoursHint: "Утренний чай, обеды и атмосферные ужины на закате",
+        phoneLabel: "Телефон и WhatsApp",
+        btnCallNow: "Позвонить",
+        btnOpenMap: "Открыть в Google Картах",
+        quoteText: "«Место, где аромат свежего зелёного чая и хорезмских специй встречается с древними стенами Ичан-Калы.»",
+        quoteAuthor: "Чайхана Mirza Boshi",
+        walk1Name: "Мавзолей Пахлавона Махмуда",
+        walk1Time: "1 мин пешком",
+        walk2Name: "Минарет Ислам-Ходжа",
+        walk2Time: "2 мин пешком",
+        walk3Name: "Кальта-Минор (Западные ворота)",
+        walk3Time: "5 мин пешком",
+        footerAddr: "ул. Пахлавона Махмуда, 1, Ичан-Кала, Хива",
+        footerCopy: "© Чайхана Mirza Boshi • Добро пожаловать в Хорезм",
+        mobileCall: "Звонок",
+        confirmMsg: (d) => `${d.name}, спасибо! Бронь на ${d.guests} гост. (${d.date} в ${d.time}, ${d.seatingLabel}) готова. Нажмите кнопку ниже, чтобы мгновенно отправить её администратору в WhatsApp (+998 93 569 89 89).`
+      },
+      uz: {
+        brandSub: "Ichan-Qal’a • Xiva",
+        heroBadge: "YUNESKO merosi — Ichan-Qal’a qo‘rg‘oni ichida",
+        heroTitle: "Mirza Boshi choyxonasi — Ichan-Qal’adagi asl Xorazm taomlari",
+        heroSubtitle: "O‘ymakor yog‘och ustunli salqin hovli, Xiva kulolchiligi va qadimiy Ipak yo‘li mehmondo‘stligi og‘ushida asl Xorazm lazzatlaridan bahramand bo‘ling.",
+        ratingReviews: "879+ sayyohlar sharhi",
+        btnBook: "Joy band qilish",
+        btnMenu: "Menyuni ko‘rish",
+        stripHoursLabel: "Har kuni ochiq",
+        stripCourtyardLabel: "Muhit",
+        stripCourtyardVal: "So‘ri va ayvon",
+        stripLocationLabel: "Mo‘ljal",
+        stripLocationVal: "Pahlavon Mahmud, 1",
+        menuEyebrow: "Xivaning pazandalik merosi",
+        menuHeading: "Mashhur Xorazm taomlari",
+        menuIntro: "Qadimiy Xorazm oilaviy retseptlari asosida yangi tayyorlanadi. Taomni bron izohiga qo‘shish uchun ustiga bosing.",
+        menuNote: "Har kuni vegetarian taomlar, issiq tandir non va sayyohlik guruhlari (10–60 mehmon) uchun maxsus set-menyular mavjud.",
+        addDish: "+ Oldindan tanlash",
+        addedDish: "✓ Bronga qo‘shildi",
+        selectedCount: (n) => `${n} ta taom tanlandi — Band qilishga o‘tish →`,
+        bookEyebrow: "Stol va guruh kechki ovqatini band qilish",
+        bookHeading: "Mirza Boshi’da joy band qiling",
+        bookSub: "Yakka sayyohlar, oilalar va sayyohlik guruhlari uchun. Oldindan to‘lov talab qilinmaydi.",
+        labelDate: "Sana",
+        labelTime: "Vaqt (09:00 – 20:30)",
+        labelGuests: "Mehmonlar soni",
+        presetGroup: "15+ Guruh",
+        labelSeating: "Joylashuv hududi",
+        seatCourtyard: "Salqin ichki hovli",
+        seatTapchan: "Milliy so‘ri (tapchan)",
+        seatIndoor: "Sharqona ichki zal",
+        seatGroup: "Guruh uchun banket joylashuvi",
+        labelName: "Ismingiz",
+        phName: "Masalan, Azizbek Karimov",
+        labelPhone: "Telefon / WhatsApp",
+        phPhone: "+998 93 123 45 67",
+        labelNotes: "Tanlangan taomlar yoki istaklar (ixtiyoriy)",
+        phNotes: "Shivit oshi, salqin joy, guruh kechki ovqati...",
+        btnSubmitBooking: "Band qilish so‘rovini tasdiqlash",
+        confirmTitle: "Band qilish so‘rovi tayyor!",
+        btnSendWhatsApp: "WhatsApp orqali yuborish",
+        btnEditBooking: "Ma’lumotlarni tahrirlash",
+        contactEyebrow: "Ko‘hna Xivada kutib qolamiz",
+        contactHeading: "Manzil va aloqa",
+        addrLabel: "Manzil",
+        addrValue: "Xiva, Ichan-Qal’a, Pahlavon Mahmud ko‘chasi, 1",
+        addrHint: "Pahlavon Mahmud maqbarasi va Islom Xo‘ja minorasi yonida",
+        hoursLabel: "Ish vaqti",
+        hoursDaily: "Har kuni",
+        hoursHint: "Tonggi choy, tushlik va quyosh botishidagi kechki ovqat",
+        phoneLabel: "Telefon va WhatsApp",
+        btnCallNow: "Qo‘ng‘iroq qilish",
+        btnOpenMap: "Google Xaritada ochish",
+        quoteText: "“Ko‘k choy ifori va Xorazm ziravorlari bo‘yi Ichan-Qal’aning boqiy devorlari bilan uyg‘unlashgan maskan.”",
+        quoteAuthor: "Mirza Boshi choyxonasi",
+        walk1Name: "Pahlavon Mahmud maqbarasi",
+        walk1Time: "1 daqiqalik yo‘l",
+        walk2Name: "Islom Xo‘ja minorasi",
+        walk2Time: "2 daqiqalik yo‘l",
+        walk3Name: "Kalta Minor (G‘arbiy darvoza)",
+        walk3Time: "5 daqiqalik yo‘l",
+        footerAddr: "Pahlavon Mahmud ko‘chasi, 1, Ichan-Qal’a, Xiva",
+        footerCopy: "© Mirza Boshi choyxonasi • Xorazmga xush kelibsiz",
+        mobileCall: "Aloqa",
+        confirmMsg: (d) => `Rahmat, ${d.name}! ${d.date} kuni soat ${d.time} da ${d.guests} kishilik joy (${d.seatingLabel}) uchun so‘rov tayyor. WhatsApp (+998 93 569 89 89) orqali yuborish uchun quyidagi tugmani bosing.`
+      }
+    };
+
+    const menuItems = [
+      {
+        id: "shivit-oshi",
+        priceUzs: "78,000 UZS",
+        priceUsd: "~$6.10",
+        accent: "majolica",
+        icon: "🌿",
+        badge: {
+          en: "Khiva #1 Icon",
+          ru: "Визитная карточка Хивы",
+          uz: "Xiva shoh taomi"
+        },
+        name: {
+          en: "Shivit Oshi",
+          ru: "Шивит Оши (зелёная лапша)",
+          uz: "Shivit Oshi"
+        },
+        desc: {
+          en: "Vibrant handmade noodles infused with fresh Khorezm dill juice, topped with slow-braised beef & vegetable ragout and cool tangy suzma yogurt.",
+          ru: "Изумрудная домашняя лапша на свежем укропном настое, подаётся с ароматным мясным каймаком-рагу из говядины с овощами и прохладной сюзьмой.",
+          uz: "Yangi shivit sharbatida qorilgan zumrad qo‘lbola lag‘mon, ustida yumshoq mol go‘shti va sabzavotli qayla hamda muzdek suzma bilan tortiladi."
+        }
+      },
+      {
+        id: "tukhum-barak",
+        priceUzs: "68,000 UZS",
+        priceUsd: "~$5.30",
+        accent: "terracotta",
+        icon: "🥟",
+        badge: {
+          en: "Royal Recipe",
+          ru: "Ханский рецепт",
+          uz: "Xonlar retsepti"
+        },
+        name: {
+          en: "Tukhum Barak",
+          ru: "Тухум Барак (яичные пельмени)",
+          uz: "Tuxum Barak"
+        },
+        desc: {
+          en: "Delicate square dumplings filled with seasoned whisked farm eggs & sesame oil, poached to cloud-like softness and served with melted butter & sour cream.",
+          ru: "Нежнейшие хорезмские пельмени с начинкой из взбитого домашнего яйца с кунжутным маслом и специями. Подаются с топлёным маслом и сметаной.",
+          uz: "Kunjut yog‘i va ko‘katlar qo‘shib ko‘pirtirilgan tuxumli nozik Xorazm baraklari — eritilgan sariyog‘ va qaymoq bilan dasturxonga tortiladi."
+        }
+      },
+      {
+        id: "gumma-samsa",
+        priceUzs: "42,000 UZS",
+        priceUsd: "~$3.30",
+        accent: "terracotta",
+        icon: "🥐",
+        badge: {
+          en: "Hot from Tandoor",
+          ru: "С пылу с жару",
+          uz: "Tandirdan uzilgan"
+        },
+        name: {
+          en: "Gumma / Tandoor Samsa",
+          ru: "Гумма / Тандырная Самса",
+          uz: "Gumma / Tandir Somsa"
+        },
+        desc: {
+          en: "Golden crispy Khorezmian gumma pastries or flaky clay-oven samsa filled with hand-chopped spiced beef & sweet onions, served with tomato-herb sauce.",
+          ru: "Золотистая хрустящая хорезмская гумма или слоёная самса из глиняного тандыра с рубленой говядиной, луком и зирой и домашним томатным соусом.",
+          uz: "Tillarang qarsildoq Xorazm gummasi yoki tandirda pishgan qatlama somsa — to‘g‘ralgan mol go‘shti, piyoz, zira va maxsus pomidor sousi bilan."
+        }
+      },
+      {
+        id: "khorezm-plov",
+        priceUzs: "75,000 UZS",
+        priceUsd: "~$5.90",
+        accent: "majolica",
+        icon: "🍲",
+        badge: {
+          en: "Slow-Cooked 5 hrs",
+          ru: "Томится 5 часов",
+          uz: "5 soat damlangan"
+        },
+        name: {
+          en: "Khorezm Plov (Chalov)",
+          ru: "Хорезмский плов (Чалов)",
+          uz: "Xorazm Palovi (Chalov)"
+        },
+        desc: {
+          en: "Authentic Khiva-style pilaf gently simmered in a cast-iron kazan with large cuts of tender beef, sweet yellow carrots, and fragrant Khorezm rice.",
+          ru: "Знаменитый хивинский «чалов» — лёгкий, благородный плов, долго томлённый в чугунном казане с крупными кусками говядины и жёлтой морковью.",
+          uz: "Cho‘yan qozonda past olovda uzoq damlangan mashhur Xorazm chalovi — barra mol go‘shti, sariq sabzi va xushbo‘y Xorazm guruchidan."
+        }
+      },
+      {
+        id: "green-tea-sweets",
+        priceUzs: "48,000 UZS",
+        priceUsd: "~$3.80",
+        accent: "gold",
+        icon: "🫖",
+        badge: {
+          en: "Choyxona Set for 2",
+          ru: "Чайный сет на двоих",
+          uz: "Choyxona to‘plami"
+        },
+        name: {
+          en: "Green Tea with Local Sweets",
+          ru: "Зелёный чай с восточными сладостями",
+          uz: "Ko‘k choy va Xorazm shirinliklari"
+        },
+        desc: {
+          en: "Porcelain teapot of fragrant green tea served in traditional piala bowls alongside Khorezm halva, crystalline navat sugar, roasted almonds & dried apricots.",
+          ru: "Фарфоровый чайник душистого зелёного чая в традиционных пиалах с домашней хорезмской халвой, кристаллами навата, миндалём и курагой.",
+          uz: "Milliy piyolalarda xushbo‘y ko‘k choy, Xorazm holvasi, billur navot, qovurilgan bodom va turshaklar to‘plami bilan."
+        }
+      }
+    ];
+
+    let currentLang = "en";
+    const selectedDishIds = new Set();
+
+    const menuGrid = document.getElementById("menu-grid");
+    const selectedPill = document.getElementById("selected-dishes-pill");
+    const notesField = document.getElementById("book-notes");
+
+    function renderMenu() {
+      const t = translations[currentLang];
+      menuGrid.innerHTML = menuItems.map((item, idx) => {
+        const isSelected = selectedDishIds.has(item.id);
+        const isWide = idx === menuItems.length - 1;
+        const badgeStyles =
+          item.accent === "majolica"
+            ? "bg-majolica-tint text-majolica border-majolica/20"
+            : item.accent === "terracotta"
+            ? "bg-terracotta-soft text-terracotta border-terracotta/20"
+            : "bg-amber-50 text-amber-800 border-amber-300/50";
+
+        return `
+          <article
+            data-dish-id="${item.id}"
+            class="${isWide ? 'md:col-span-2' : ''} group cursor-pointer rounded-2xl bg-white p-5 sm:p-6 border transition-all shadow-card ${
+              isSelected
+                ? 'border-majolica ring-2 ring-majolica/30 bg-majolica-tint/20'
+                : 'border-sand-border hover:border-majolica/60'
+            }"
+          >
+            <div class="flex items-start justify-between gap-3 mb-2.5">
+              <div class="flex items-center gap-2.5">
+                <span class="w-10 h-10 rounded-xl bg-sand flex items-center justify-center text-xl shrink-0 border border-sand-border">
+                  ${item.icon}
+                </span>
+                <div>
+                  <span class="inline-block text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full border ${badgeStyles}">
+                    ${item.badge[currentLang]}
+                  </span>
+                  <h3 class="font-serif text-xl sm:text-2xl font-bold text-ink leading-tight mt-0.5">
+                    ${item.name[currentLang]}
+                  </h3>
+                </div>
+              </div>
+              <div class="text-right shrink-0">
+                <div class="text-sm sm:text-base font-bold text-terracotta">${item.priceUzs}</div>
+                <div class="text-[11px] font-medium text-ink-muted">${item.priceUsd}</div>
+              </div>
+            </div>
+
+            <p class="text-xs sm:text-sm text-ink-muted leading-relaxed mb-4">
+              ${item.desc[currentLang]}
+            </p>
+
+            <div class="flex items-center justify-between pt-3 border-t border-sand">
+              <span class="text-[11px] text-ink-muted font-medium">Mirza Boshi Authentic Kitchen</span>
+              <button
+                type="button"
+                class="text-xs font-bold px-3 py-1.5 rounded-lg transition-colors ${
+                  isSelected
+                    ? 'bg-majolica text-white'
+                    : 'bg-sand text-majolica group-hover:bg-majolica group-hover:text-white'
+                }"
+              >
+                ${isSelected ? t.addedDish : t.addDish}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      // Attach click handlers to cards
+      document.querySelectorAll("[data-dish-id]").forEach((card) => {
+        card.addEventListener("click", () => {
+          const id = card.getAttribute("data-dish-id");
+          if (selectedDishIds.has(id)) {
+            selectedDishIds.delete(id);
+          } else {
+            selectedDishIds.add(id);
+          }
+          syncSelectedDishesToNotes();
+          renderMenu();
+        });
+      });
+
+      updateSelectedPill();
+    }
+
+    function syncSelectedDishesToNotes() {
+      const names = menuItems
+        .filter((m) => selectedDishIds.has(m.id))
+        .map((m) => m.name[currentLang]);
+      notesField.value = names.join(", ");
+    }
+
+    function updateSelectedPill() {
+      const count = selectedDishIds.size;
+      if (count > 0) {
+        selectedPill.textContent = translations[currentLang].selectedCount(count);
+        selectedPill.classList.remove("hidden");
+      } else {
+        selectedPill.classList.add("hidden");
+      }
+    }
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      const t = translations[lang];
+
+      // Update text nodes
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (t[key] && typeof t[key] === "string") {
+          el.textContent = t[key];
+        }
+      });
+
+      // Update placeholders
+      document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-placeholder");
+        if (t[key]) {
+          el.setAttribute("placeholder", t[key]);
+        }
+      });
+
+      // Highlight active language button
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        const isCurrent = btn.getAttribute("data-lang") === lang;
+        btn.className = isCurrent
+          ? "lang-btn px-2.5 py-1 rounded-full text-xs font-bold tracking-wider transition-all bg-majolica text-white shadow-sm"
+          : "lang-btn px-2.5 py-1 rounded-full text-xs font-bold tracking-wider transition-all text-ink-muted hover:text-ink";
+      });
+
+      if (selectedDishIds.size > 0) {
+        syncSelectedDishesToNotes();
+      }
+      renderMenu();
+    }
+
+    // Language switcher events
+    document.querySelectorAll(".lang-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        setLanguage(btn.getAttribute("data-lang"));
+      });
+    });
+
+    // Initialize default date to today
+    const dateInput = document.getElementById("book-date");
+    const today = new Date();
+    const yyyy = today.getFullYear();
+    const mm = String(today.getMonth() + 1).padStart(2, "0");
+    const dd = String(today.getDate()).padStart(2, "0");
+    const todayIso = `${yyyy}-${mm}-${dd}`;
+    dateInput.value = todayIso;
+    dateInput.min = todayIso;
+
+    // Guests stepper & presets
+    const guestsInput = document.getElementById("book-guests");
+    document.getElementById("guest-minus").addEventListener("click", () => {
+      const val = Math.max(1, (parseInt(guestsInput.value, 10) || 2) - 1);
+      guestsInput.value = val;
+    });
+    document.getElementById("guest-plus").addEventListener("click", () => {
+      const val = Math.min(60, (parseInt(guestsInput.value, 10) || 2) + 1);
+      guestsInput.value = val;
+    });
+    document.querySelectorAll(".guest-preset").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        guestsInput.value = btn.getAttribute("data-guests");
+        if (parseInt(guestsInput.value, 10) >= 10) {
+          document.getElementById("book-seating").value = "group";
+        }
+      });
+    });
+
+    // Booking Form Submission
+    const bookingForm = document.getElementById("booking-form");
+    const confirmationBox = document.getElementById("booking-confirmation");
+    const confirmSummary = document.getElementById("confirm-summary");
+    const whatsappLink = document.getElementById("whatsapp-confirm-link");
+
+    bookingForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const t = translations[currentLang];
+      const seatingSelect = document.getElementById("book-seating");
+      const seatingLabel = seatingSelect.options[seatingSelect.selectedIndex].textContent.trim();
+
+      const data = {
+        date: dateInput.value,
+        time: document.getElementById("book-time").value,
+        guests: guestsInput.value,
+        seatingLabel,
+        name: document.getElementById("book-name").value.trim(),
+        phone: document.getElementById("book-phone").value.trim(),
+        notes: notesField.value.trim()
+      };
+
+      confirmSummary.textContent = t.confirmMsg(data);
+
+      const waMessage = [
+        `Assalomu alaykum! Table Reservation — Tea House Mirza Boshi`,
+        `• Name: ${data.name}`,
+        `• Guests: ${data.guests}`,
+        `• Date & Time: ${data.date} at ${data.time}`,
+        `• Seating: ${data.seatingLabel}`,
+        `• Contact: ${data.phone}`,
+        data.notes ? `• Pre-order / Notes: ${data.notes}` : null
+      ]
+        .filter(Boolean)
+        .join("\n");
+
+      whatsappLink.href = `https://wa.me/998935698989?text=${encodeURIComponent(waMessage)}`;
+
+      confirmationBox.classList.remove("hidden");
+      confirmationBox.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+
+    document.getElementById("edit-booking-btn").addEventListener("click", () => {
+      confirmationBox.classList.add("hidden");
+      document.getElementById("book-name").focus();
+    });
+
+    // Initial render in EN (default)
+    setLanguage("en");
+  </script>
+</body>
+</html>
